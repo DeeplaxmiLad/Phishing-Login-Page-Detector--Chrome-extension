@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Fake Login Page Detector (Auto)",
+  "version": "3.0",
+  "description": "Automatically detects safe or fake login pages",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
